@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="org.dekimu.scholar.fragments.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_learn"
+            app:destination="@id/nav_learn" />
+        <action
+            android:id="@+id/action_home_to_opportunities"
+            app:destination="@id/nav_opportunities" />
+        <action
+            android:id="@+id/action_home_to_explore"
+            app:destination="@id/nav_explore" />
+        <action
+            android:id="@+id/action_home_to_gallery"
+            app:destination="@id/nav_gallery" />
+        <action
+            android:id="@+id/action_home_to_pillars"
+            app:destination="@id/nav_pillars" />
+        <action
+            android:id="@+id/action_home_to_catalogue"
+            app:destination="@id/nav_catalogue" />
+        <action
+            android:id="@+id/action_home_to_about"
+            app:destination="@id/nav_about" />
+        <action
+            android:id="@+id/action_home_to_enrollment"
+            app:destination="@id/nav_enrollment" />
+        <action
+            android:id="@+id/action_home_to_contact"
+            app:destination="@id/nav_contact" />
+        <action
+            android:id="@+id/action_home_to_faq"
+            app:destination="@id/nav_faq" />
+        <action
+            android:id="@+id/action_home_to_scholarships"
+            app:destination="@id/nav_scholarships" />
+        <action
+            android:id="@+id/action_home_to_chapter"
+            app:destination="@id/nav_chapter" />
+        <action
+            android:id="@+id/action_home_to_founder"
+            app:destination="@id/nav_founder" />
+        <action
+            android:id="@+id/action_home_to_managing_director"
+            app:destination="@id/nav_managing_director" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_opportunities"
+        android:name="org.dekimu.scholar.fragments.OpportunitiesFragment"
+        android:label="@string/nav_opportunities"
+        tools:layout="@layout/fragment_opportunities">
+        <action
+            android:id="@+id/action_opportunities_to_scholarships"
+            app:destination="@id/nav_scholarships" />
+        <deepLink app:uri="dekimu://opportunities" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_explore"
+        android:name="org.dekimu.scholar.fragments.ExploreFragment"
+        android:label="@string/nav_explore"
+        tools:layout="@layout/fragment_explore">
+        <action
+            android:id="@+id/action_explore_to_pillars"
+            app:destination="@id/nav_pillars" />
+        <action
+            android:id="@+id/action_explore_to_catalogue"
+            app:destination="@id/nav_catalogue" />
+        <action
+            android:id="@+id/action_explore_to_about"
+            app:destination="@id/nav_about" />
+        <action
+            android:id="@+id/action_explore_to_scholarships"
+            app:destination="@id/nav_scholarships" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_learn"
+        android:name="org.dekimu.scholar.fragments.LearnFragment"
+        android:label="@string/learn_title"
+        tools:layout="@layout/fragment_notes" />
+
+    <fragment
+        android:id="@+id/nav_gallery"
+        android:name="org.dekimu.scholar.fragments.GalleryFragment"
+        android:label="@string/nav_gallery"
+        tools:layout="@layout/fragment_gallery" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="org.dekimu.scholar.fragments.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profile_to_auth"
+            app:destination="@id/nav_auth" />
+        <action
+            android:id="@+id/action_profile_to_practice"
+            app:destination="@id/nav_practice" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_practice"
+        android:name="org.dekimu.scholar.fragments.PracticeFragment"
+        android:label="Practice"
+        tools:layout="@layout/fragment_practice" />
+
+    <fragment
+        android:id="@+id/nav_auth"
+        android:name="org.dekimu.scholar.fragments.AuthFragment"
+        android:label="Login / Sign Up"
+        tools:layout="@layout/fragment_auth" />
+
+    <fragment
+        android:id="@+id/nav_pillars"
+        android:name="org.dekimu.scholar.fragments.PillarsFragment"
+        android:label="Core Pillars"
+        tools:layout="@layout/fragment_pillars" />
+
+    <fragment
+        android:id="@+id/nav_catalogue"
+        android:name="org.dekimu.scholar.fragments.CatalogueFragment"
+        android:label="Program Catalogue"
+        tools:layout="@layout/fragment_catalogue" />
+
+    <fragment
+        android:id="@+id/nav_about"
+        android:name="org.dekimu.scholar.fragments.AboutFragment"
+        android:label="About DEKIMU"
+        tools:layout="@layout/fragment_about" />
+
+    <fragment
+        android:id="@+id/nav_enrollment"
+        android:name="org.dekimu.scholar.fragments.EnrollmentFragment"
+        android:label="Enrollment"
+        tools:layout="@layout/fragment_enrollment" />
+
+    <fragment
+        android:id="@+id/nav_contact"
+        android:name="org.dekimu.scholar.fragments.ContactFragment"
+        android:label="Contact Us"
+        tools:layout="@layout/fragment_contact" />
+
+    <fragment
+        android:id="@+id/nav_faq"
+        android:name="org.dekimu.scholar.fragments.FaqFragment"
+        android:label="FAQ"
+        tools:layout="@layout/fragment_faq" />
+
+    <fragment
+        android:id="@+id/nav_scholarships"
+        android:name="org.dekimu.scholar.fragments.ScholarshipsFragment"
+        android:label="Scholarships Hub"
+        tools:layout="@layout/fragment_scholarships">
+        <action
+            android:id="@+id/action_scholarships_to_detail"
+            app:destination="@id/nav_scholarship_detail">
+            <argument
+                android:name="scholarshipId"
+                app:argType="string" />
+        </action>
+        <deepLink app:uri="dekimu://scholarships" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_scholarship_detail"
+        android:name="org.dekimu.scholar.fragments.ScholarshipDetailFragment"
+        android:label="Opportunity Detail"
+        tools:layout="@layout/fragment_scholarship_detail" />
+
+    <fragment
+        android:id="@+id/nav_managing_director"
+        android:name="org.dekimu.scholar.fragments.ManagingDirectorFragment"
+        android:label="@string/nav_managing_director"
+        tools:layout="@layout/fragment_managing_director">
+        <action
+            android:id="@+id/action_managing_director_to_admin"
+            app:destination="@id/nav_admin_opportunities" />
+        <action
+            android:id="@+id/action_managing_director_to_founder"
+            app:destination="@id/nav_founder" />
+        <action
+            android:id="@+id/action_managing_director_to_chapters"
+            app:destination="@id/nav_chapter" />
+        <action
+            android:id="@+id/action_managing_director_to_gallery"
+            app:destination="@id/nav_gallery" />
+        <action
+            android:id="@+id/action_managing_director_to_photo_library"
+            app:destination="@id/nav_photo_management" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_photo_management"
+        android:name="org.dekimu.scholar.fragments.PhotoManagementFragment"
+        android:label="Photo Library"
+        tools:layout="@layout/fragment_photo_management" />
+
+    <fragment
+        android:id="@+id/nav_admin_opportunities"
+        android:name="org.dekimu.scholar.fragments.AdminOpportunitiesFragment"
+        android:label="Scholarship Admin"
+        tools:layout="@layout/fragment_admin_opportunities" />
+
+    <fragment
+        android:id="@+id/nav_chapter"
+        android:name="org.dekimu.scholar.fragments.ChapterFragment"
+        android:label="@string/nav_chapters"
+        tools:layout="@layout/fragment_chapter">
+        <action
+            android:id="@+id/action_chapter_to_opportunities"
+            app:destination="@id/nav_opportunities" />
+        <deepLink app:uri="dekimu://chapters" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_founder"
+        android:name="org.dekimu.scholar.fragments.FounderFragment"
+        android:label="Founder's Story"
+        tools:layout="@layout/fragment_founder" />
+
+</navigation>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Frosted navy header sheet with an amber→teal luminous lower edge. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="@color/glass_dark_end"
+                android:endColor="@color/glass_dark_start"
+                android:type="linear" />
+            <stroke
+                android:width="1dp"
+                android:color="@color/glass_edge" />
+            <corners
+                android:bottomLeftRadius="@dimen/radius_xl"
+                android:bottomRightRadius="@dimen/radius_xl" />
+        </shape>
+    </item>
+    <!-- Soft amber light catch near the top right. -->
+    <item
+        android:width="220dp"
+        android:height="220dp"
+        android:gravity="top|end"
+        android:right="-40dp"
+        android:top="-110dp">
+        <shape android:shape="oval">
+            <gradient
+                android:centerColor="#38EE7620"
+                android:endColor="#00EE7620"
+                android:gradientRadius="65%"
+                android:type="radial" />
+        </shape>
+    </item>
+    <!-- Luminous hairline tracing the lower edge. -->
+    <item
+        android:height="2dp"
+        android:gravity="bottom"
+        android:left="24dp"
+        android:right="24dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#00EE7620"
+                android:centerColor="#CCF9C76B"
+                android:endColor="#002E8B7A"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_glass_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/space_48">
+
+        <!-- Documentary hero: authentic DEKIMU photograph, offline -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="300dp">
+
+            <ImageView
+                android:id="@+id/founderHeroImage"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Visitors' book photograph from a DEKIMU engagement"
+                android:scaleType="centerCrop"
+                android:src="@drawable/dekimu_visitors_book" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/photo_scrim" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/page_margin"
+                android:paddingBottom="@dimen/space_24">
+
+                <TextView
+                    android:id="@+id/tvFounderEyebrow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="FOUNDER'S PORTAL"
+                    android:textAppearance="@style/TextAppearance.Dekimu.Overline.OnDark" />
+
+                <TextView
+                    android:id="@+id/tvFounderName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:text="Dennis Kimathi"
+                    android:textAppearance="@style/TextAppearance.Dekimu.Hero" />
+
+                <TextView
+                    android:id="@+id/tvFounderRole"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:text="Founder &amp; Chairman, DEKIMU SPACE ORGANIZATION"
+                    android:textAppearance="@style/TextAppearance.Dekimu.OnDark.Body" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/page_margin"
+            android:paddingTop="@dimen/section_gap">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="THE STORY"
+                android:textAppearance="@style/TextAppearance.Dekimu.Overline.OnDark" />
+
+            <LinearLayout
+                android:id="@+id/llFounderSections"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_16"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/page_margin"
+            android:paddingTop="@dimen/section_gap">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A CLEARER PORTRAIT"
+                android:textAppearance="@style/TextAppearance.Dekimu.Overline.OnDark" />
+
+            <ImageView
+                android:id="@+id/founderSecondaryImage"
+                android:layout_width="match_parent"
+                android:layout_height="240dp"
+                android:layout_marginTop="@dimen/space_12"
+                android:contentDescription="Visitors' book photograph from a DEKIMU engagement"
+                android:scaleType="centerCrop"
+                android:src="@drawable/dekimu_visitors_book" />
+
+            <TextView
+                android:id="@+id/tvFounderSecondaryCaption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8"
+                android:text="Visitors' book photograph from a DEKIMU engagement. Identity and event details are not confirmed."
+                android:textAppearance="@style/TextAppearance.Dekimu.Caption"
+                android:textColor="@color/ink_300" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/page_margin"
+            android:paddingTop="@dimen/section_gap">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PHOTOGRAPHS"
+                android:textAppearance="@style/TextAppearance.Dekimu.Overline.OnDark" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8"
+                android:text="Moments from DEKIMU sessions and community work. All photographs are bundled offline."
+                android:textAppearance="@style/TextAppearance.Dekimu.OnDark.Body" />
+
+            <LinearLayout
+                android:id="@+id/llFounderPhotos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_16"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/page_margin"
+            android:paddingTop="@dimen/section_gap">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnContactFounder"
+                style="@style/Widget.Dekimu.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:text="CONTACT DEKIMU"
+                app:icon="@drawable/ic_email" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:text="Founder biography details are published only when supplied by DEKIMU."
+                android:textAppearance="@style/TextAppearance.Dekimu.Caption"
+                android:textColor="@color/ink_300" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

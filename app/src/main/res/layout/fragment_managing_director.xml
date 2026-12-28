@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app_canvas"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/space_48">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/page_margin"
+            android:layout_marginTop="@dimen/space_24"
+            app:cardBackgroundColor="@color/glass_dark_end"
+            app:cardCornerRadius="@dimen/radius_lg"
+            app:cardElevation="@dimen/card_elevation"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MANAGING DIRECTOR PORTAL"
+                    android:textAppearance="@style/TextAppearance.Dekimu.Overline.OnDark"
+                    android:textColor="@color/gold_400" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:text="DEKIMU SCHOLAR"
+                    android:textAppearance="@style/TextAppearance.Dekimu.OnDark.Title"
+                    android:textColor="@color/white" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:text="Operations, content, photography, people and administration"
+                    android:textAppearance="@style/TextAppearance.Dekimu.OnDark.Body"
+                    android:textColor="@color/ink_300" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_12"
+                    android:text="This portal is a professional local framework. Publishing, approvals, user roles, cloud uploads and backend sync require a real admin backend; nothing fake is claimed."
+                    android:textAppearance="@style/TextAppearance.Dekimu.OnDark.Body"
+                    android:textColor="@color/ink_300" />
+
+                <TextView
+                    android:id="@+id/tvPortalSecurityNote"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_8"
+                    android:text="Local management area. Release builds require device credentials; shared role authorization and audit retention still require a production backend."
+                    android:textAppearance="@style/TextAppearance.Dekimu.Caption"
+                    android:textColor="@color/gold_400" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/page_margin"
+            android:paddingTop="@dimen/section_gap">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PHOTO OPERATIONS"
+                android:textAppearance="@style/TextAppearance.Dekimu.Overline"
+                android:textColor="@color/gold_400" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                app:cardBackgroundColor="@color/glass_light_start"
+                app:cardCornerRadius="@dimen/radius_lg"
+                app:cardElevation="@dimen/card_elevation"
+                app:strokeColor="@color/glass_edge_bright"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/card_padding">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvMdPhotoPending"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="0"
+                                android:textAppearance="@style/TextAppearance.Dekimu.Headline"
+                                android:textColor="@color/navy_900" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="pending review"
+                                android:textAppearance="@style/TextAppearance.Dekimu.Caption"
+                                android:textColor="@color/ink_500" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvMdPhotoPublished"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="0"
+                                android:textAppearance="@style/TextAppearance.Dekimu.Headline"
+                                android:textColor="@color/navy_900" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="published"
+                                android:textAppearance="@style/TextAppearance.Dekimu.Caption"
+                                android:textColor="@color/ink_500" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_12"
+                        android:text="RECENT LIBRARY ACTIVITY"
+                        android:textAppearance="@style/TextAppearance.Dekimu.Overline"
+                        android:textColor="@color/gold_700" />
+
+                    <TextView
+                        android:id="@+id/tvMdPhotoAudit"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_4"
+                        android:text="No library activity yet."
+                        android:textAppearance="@style/TextAppearance.Dekimu.Caption"
+                        android:textColor="@color/ink_500" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnOpenPhotoLibrary"
+                        style="@style/Widget.Dekimu.Button.Primary"
+                        android:layout_width="match_parent"
+                        android:layout_height="@dimen/button_height"
+                        android:layout_marginTop="@dimen/space_12"
+                        android:text="OPEN PHOTO LIBRARY &amp; APPROVALS" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/page_margin"
+            android:paddingTop="@dimen/section_gap">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="OPERATIONS"
+                android:textAppearance="@style/TextAppearance.Dekimu.Overline"
+                android:textColor="@color/gold_400" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOpenAdmin"
+                style="@style/Widget.Dekimu.Button.Primary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginTop="@dimen/space_12"
+                android:text="SCHOLARSHIP DATA ADMIN" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOpenFounder"
+                style="@style/Widget.Dekimu.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginTop="@dimen/space_8"
+                android:text="FOUNDER EDITORIAL" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOpenChapters"
+                style="@style/Widget.Dekimu.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginTop="@dimen/space_8"
+                android:text="CHAPTERS" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOpenGallery"
+                style="@style/Widget.Dekimu.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/button_height"
+                android:layout_marginTop="@dimen/space_8"
+                android:text="PHOTOGRAPHY" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/page_margin"
+            android:paddingTop="@dimen/section_gap">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PHOTO SESSIONS &amp; AUTONOMY"
+                android:textAppearance="@style/TextAppearance.Dekimu.Overline"
+                android:textColor="@color/gold_400" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8"
+                android:text="Photographs now move through Draft, Pending Review, Approved and Published, with Rejected and Archived states. Uploads stay in app-private storage; no Unsplash, stock, AI or Google Photos source links are used."
+                android:textAppearance="@style/TextAppearance.Dekimu.Body"
+                android:textColor="@color/ink_300" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                android:text="Publication consent and identity/caption confirmations are explicit checkboxes. The seeded photographs are marked unverified until a reviewer confirms them; no portrait or identity is inferred."
+                android:textAppearance="@style/TextAppearance.Dekimu.Body"
+                android:textColor="@color/ink_300" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/page_margin"
+            android:paddingTop="@dimen/section_gap">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PEOPLE / SUPPLIED PORTAL"
+                android:textAppearance="@style/TextAppearance.Dekimu.Overline"
+                android:textColor="@color/gold_400" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_12"
+                app:cardBackgroundColor="@color/glass_light_start"
+                app:cardCornerRadius="@dimen/radius_lg"
+                app:cardElevation="@dimen/card_elevation"
+                app:strokeColor="@color/glass_edge_bright"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/card_padding">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Ahlam Mohammad"
+                        android:textAppearance="@style/TextAppearance.Dekimu.Title"
+                        android:textColor="@color/ink_900" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_8"
+                        android:text="Academics Secretary, MMKUSA · Chairlady, Muslims Association, MKU"
+                        android:textAppearance="@style/TextAppearance.Dekimu.Body"
+                        android:textColor="@color/ink_500" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_12"
+                        android:text="Only supplied role details are shown. No biography, photo, contact, achievements or extra claims are added."
+                        android:textAppearance="@style/TextAppearance.Dekimu.Caption"
+                        android:textColor="@color/ink_400" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

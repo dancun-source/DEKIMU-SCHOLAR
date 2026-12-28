@@ -1,0 +1,39 @@
+# Gradle build output
+/build
+
+# Local properties (contains keystore passwords)
+local.properties
+
+# Keystore files (private/secret)
+*.jks
+keystore.properties
+upload-keystore.jks
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Idea / Eclipse / VS Code / OS project files
+.idea/
+.vscode/
+*.iml
+*.log
+
+# Gradle cache
+.gradle/
+
+# Android Studio / IntelliJ
+/.gradle/
+/build/
+
+# Sensitive store assets (not for public repo)
+store/screenshots/
+store/feature-graphic-*.png
+
+# Generated / temp files
+/scripts/*.pyw
+/.artifacts/
+
+# Sensitive config
+gradle.properties
+settings.gradle.kts

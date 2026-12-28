@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- DEKIMU SPACE — Material 3 light component roles over a luminous navy glass canvas. -->
+    <style name="Theme.DEKIMU" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Brand roles -->
+        <item name="colorPrimary">@color/navy_900</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryDark">@color/navy_950</item>
+        <item name="colorPrimaryVariant">@color/navy_700</item>
+        <item name="colorPrimaryContainer">@color/edu_blue_light</item>
+        <item name="colorOnPrimaryContainer">@color/navy_900</item>
+        <item name="colorSecondary">@color/gold_600</item>
+        <item name="colorOnSecondary">@color/navy_950</item>
+        <item name="colorSecondaryVariant">@color/gold_700</item>
+        <item name="colorSecondaryContainer">@color/gold_100</item>
+        <item name="colorOnSecondaryContainer">@color/gold_700</item>
+        <item name="colorTertiary">@color/edu_blue</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorTertiaryContainer">@color/edu_blue_light</item>
+        <item name="colorOnTertiaryContainer">@color/edu_blue_dark</item>
+
+        <!-- Surfaces -->
+        <item name="colorSurface">@color/surface_white</item>
+        <item name="colorOnSurface">@color/ink_900</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/ink_500</item>
+        <item name="colorOutline">@color/line</item>
+        <item name="colorSurfaceContainerLowest">@color/surface_white</item>
+        <item name="colorSurfaceContainerLow">@color/surface_white</item>
+        <item name="colorSurfaceContainer">@color/surface_white</item>
+        <item name="colorSurfaceContainerHigh">@color/glass_light_end</item>
+        <item name="colorSurfaceContainerHighest">@color/surface_variant</item>
+        <item name="colorOutlineVariant">@color/surface_variant</item>
+
+        <!-- Feedback -->
+        <item name="colorError">@color/state_danger</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Chrome: flagship luminous navy canvas + frosted glass surfaces. -->
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">@color/navy_950</item>
+        <item name="android:navigationBarColor">@color/system_nav_bar</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">@bool/light_system_nav_bar</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@drawable/bg_app_canvas</item>
+        <item name="android:windowContentOverlay">@null</item>
+
+        <!-- Ripple / selection -->
+        <item name="colorControlHighlight">@color/ripple</item>
+    </style>
+
+    <!-- Dark surfaces used inside optional editorial sections -->
+    <style name="Theme.DEKIMU.Editorial" parent="Theme.DEKIMU">
+        <item name="android:windowBackground">@color/navy_900</item>
+        <item name="colorSurface">@color/navy_800</item>
+        <item name="colorOnSurface">@color/white</item>
+    </style>
+</resources>

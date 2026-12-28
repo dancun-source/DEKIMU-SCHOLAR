@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Flagship luminous navy canvas: a real light source behind frosted glass. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#04141C"
+                android:centerColor="#0B2534"
+                android:endColor="#071A24"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Warm amber glow, top right -->
+    <item
+        android:width="420dp"
+        android:height="420dp"
+        android:gravity="top|end"
+        android:right="-130dp"
+        android:top="-160dp">
+        <shape android:shape="oval">
+            <gradient
+                android:centerColor="#4DEE7620"
+                android:endColor="#00EE7620"
+                android:gradientRadius="65%"
+                android:type="radial" />
+        </shape>
+    </item>
+    <!-- Deep teal glow, middle left -->
+    <item
+        android:width="460dp"
+        android:height="460dp"
+        android:gravity="center_vertical|start"
+        android:left="-170dp">
+        <shape android:shape="oval">
+            <gradient
+                android:centerColor="#402E8B7A"
+                android:endColor="#002E8B7A"
+                android:gradientRadius="65%"
+                android:type="radial" />
+        </shape>
+    </item>
+    <!-- Cool blue glow, bottom right -->
+    <item
+        android:width="380dp"
+        android:height="380dp"
+        android:gravity="bottom|end"
+        android:right="-110dp"
+        android:bottom="-140dp">
+        <shape android:shape="oval">
+            <gradient
+                android:centerColor="#332563EB"
+                android:endColor="#002563EB"
+                android:gradientRadius="65%"
+                android:type="radial" />
+        </shape>
+    </item>
+</layer-list>

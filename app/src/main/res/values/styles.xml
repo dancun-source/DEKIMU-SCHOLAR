@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========================= TYPOGRAPHY ========================= -->
+
+    <style name="TextAppearance.Dekimu.Overline" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textSize">@dimen/type_overline</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/navy_700</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.12</item>
+    </style>
+
+    <!-- Same overline rhythm for dark editorial sections. -->
+    <style name="TextAppearance.Dekimu.Overline.OnDark" parent="TextAppearance.Dekimu.Overline">
+        <item name="android:textColor">@color/gold_400</item>
+    </style>
+
+    <style name="TextAppearance.Dekimu.Caption" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textSize">@dimen/type_caption</item>
+        <item name="android:textColor">@color/ink_400</item>
+    </style>
+
+    <style name="TextAppearance.Dekimu.Body" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textSize">@dimen/type_body</item>
+        <item name="android:textColor">@color/ink_500</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+
+    <style name="TextAppearance.Dekimu.BodyLarge" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textSize">@dimen/type_body_large</item>
+        <item name="android:textColor">@color/ink_700</item>
+        <item name="android:lineSpacingExtra">5dp</item>
+    </style>
+
+    <style name="TextAppearance.Dekimu.Title" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textSize">@dimen/type_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ink_900</item>
+    </style>
+
+    <style name="TextAppearance.Dekimu.Headline" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textSize">@dimen/type_headline</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ink_900</item>
+    </style>
+
+    <style name="TextAppearance.Dekimu.Display" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textSize">@dimen/type_display</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ink_900</item>
+        <item name="android:lineSpacingMultiplier">1.05</item>
+    </style>
+
+    <style name="TextAppearance.Dekimu.Hero" parent="@android:style/TextAppearance">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:textSize">@dimen/type_hero</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:lineSpacingMultiplier">1.02</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <!-- On-dark variants -->
+    <style name="TextAppearance.Dekimu.OnDark.Body" parent="TextAppearance.Dekimu.Body">
+        <item name="android:textColor">@color/ink_300</item>
+    </style>
+
+    <style name="TextAppearance.Dekimu.OnDark.BodyLarge" parent="TextAppearance.Dekimu.BodyLarge">
+        <item name="android:textColor">@color/ink_300</item>
+    </style>
+
+    <style name="TextAppearance.Dekimu.OnDark.Title" parent="TextAppearance.Dekimu.Title">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="TextAppearance.Dekimu.OnDark.Headline" parent="TextAppearance.Dekimu.Headline">
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <!-- ========================= BUTTONS ========================= -->
+
+    <style name="Widget.Dekimu.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/gold_600</item>
+        <item name="strokeColor">@color/glass_edge_bright</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/navy_950</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/type_body_small</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+
+    <style name="Widget.Dekimu.Button.OutlineDark" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/ink_300</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/type_body_small</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+    </style>
+
+    <style name="Widget.Dekimu.Button.OutlineLight" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="strokeColor">@color/line</item>
+        <item name="android:textColor">@color/navy_900</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/type_body_small</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+    </style>
+
+    <style name="Widget.Dekimu.Button.Link" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/gold_700</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">@dimen/type_body_small</item>
+    </style>
+
+    <!-- Frosted amber active pill on the glass bottom navigation bar. -->
+    <style name="Widget.Dekimu.Nav.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">#2EF9C76B</item>
+    </style>
+
+    <!-- ========================= CARDS ========================= -->
+
+    <style name="Widget.Dekimu.Card.Dark" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/glass_dark_end</item>
+        <item name="cardCornerRadius">@dimen/radius_card</item>
+        <item name="strokeColor">@color/glass_edge_bright</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+    </style>
+
+    <style name="Widget.Dekimu.Card.Light" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/glass_light_start</item>
+        <item name="cardCornerRadius">@dimen/radius_card</item>
+        <item name="strokeColor">@color/glass_edge_bright</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+    </style>
+
+    <!-- ========================= MISC ========================= -->
+
+    <style name="Widget.Dekimu.Badge" parent="@android:style/Widget.TextView">
+        <item name="android:background">@drawable/badge_background</item>
+        <item name="android:paddingStart">@dimen/space_12</item>
+        <item name="android:paddingEnd">@dimen/space_12</item>
+        <item name="android:paddingTop">@dimen/space_4</item>
+        <item name="android:paddingBottom">@dimen/space_4</item>
+        <item name="android:textAppearance">@style/TextAppearance.Dekimu.Overline</item>
+    </style>
+
+    <style name="Widget.Dekimu.Toolbar" parent="@style/Widget.Material3.Toolbar">
+        <item name="android:background">@color/surface</item>
+        <item name="android:elevation">0dp</item>
+        <item name="titleTextColor">@color/ink_900</item>
+        <item name="subtitleTextColor">@color/ink_500</item>
+        <item name="navigationIconTint">@color/ink_900</item>
+    </style>
+
+    <style name="Widget.Dekimu.Card" parent="@style/Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/glass_light_start</item>
+        <item name="cardCornerRadius">@dimen/radius_card</item>
+        <item name="strokeColor">@color/glass_edge_bright</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+    </style>
+
+    <style name="Widget.Dekimu.Card.Flat" parent="@style/Widget.Dekimu.Card">
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <style name="Widget.Dekimu.Card.Selectable" parent="@style/Widget.Dekimu.Card">
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+    </style>
+
+    <style name="Widget.Dekimu.Chip" parent="@style/Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/surface_white</item>
+        <item name="chipSurfaceColor">@color/surface_white</item>
+        <item name="chipStrokeColor">@color/line</item>
+        <item name="android:textColor">@color/ink_700</item>
+        <item name="checkedIconVisible">true</item>
+    </style>
+
+    <style name="Widget.Dekimu.TextInput" parent="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/surface_white</item>
+        <item name="boxStrokeColor">@color/line</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="hintTextColor">@color/ink_400</item>
+    </style>
+
+    <style name="Widget.Dekimu.Button.Secondary" parent="@style/Widget.Material3.Button.TonalButton">
+        <item name="backgroundTint">@color/gold_100</item>
+        <item name="android:textColor">@color/gold_700</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">@dimen/radius_md</item>
+    </style>
+
+    <style name="Widget.Dekimu.Button.Tertiary" parent="@style/Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/edu_blue_dark</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.Dekimu.Button.Icon" parent="@style/Widget.Material3.Button.IconButton">
+        <item name="android:minWidth">@dimen/touch_target</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="iconTint">@color/ink_700</item>
+    </style>
+
+    <style name="Widget.Dekimu.FloatingActionButton" parent="@style/Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/gold_600</item>
+    </style>
+
+    <!-- ===================== SHARED COMPONENTS ===================== -->
+
+    <style name="TextAppearance.Dekimu.CardTitle" parent="TextAppearance.Dekimu.Title">
+        <item name="android:textSize">@dimen/type_body_large</item>
+        <item name="android:textColor">@color/navy_900</item>
+    </style>
+
+    <style name="TextAppearance.Dekimu.Number" parent="TextAppearance.Dekimu.Overline">
+        <item name="android:textColor">@color/text_accent</item>
+    </style>
+
+    <!-- Tappable card with ripple; use for list rows and tiles. -->
+    <style name="Widget.Dekimu.Card.Row" parent="Widget.Dekimu.Card">
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:minHeight">@dimen/touch_target</item>
+        <item name="rippleColor">@color/ripple</item>
+    </style>
+</resources>

@@ -1,0 +1,18 @@
+package org.dekimu.scholar.models;
+
+/** Expandable opportunity taxonomy — UI is generated from this list. */
+public class OpportunityCategory {
+    private final String id;
+    private final String label;
+    private final String description;
+
+    public OpportunityCategory(String id, String label, String description) {
+        this.id = id;
+        this.label = label;
+        this.description = description;
+    }
+
+    public String getId() { return id; }
+    public String getLabel() { return label; }
+    public String getDescription() { return description; }
+}

@@ -1,0 +1,77 @@
+<resources>
+    <string name="app_name">DEKIMU SCHOLAR</string>
+    <string name="org_full_name">DEKIMU SPACE ORGANIZATION</string>
+    <string name="org_tagline">Nurturing Holistic and Exceptional Leaders Through Public Speaking, Leadership, Mental Health, and Academic Excellence.</string>
+
+    <!-- Navigation Labels -->
+    <string name="nav_home">Home</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_opportunities">Opportunities</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_chapters">Chapters</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_managing_director">Managing Director</string>
+    <string name="learn_title">Learn</string>
+    <string name="learn_search_hint">Search notes, projects, guides…</string>
+
+    <!-- Vision & Mission -->
+    <string name="vision_title">Raising a New Breed of Leaders</string>
+    <string name="vision_subtitle">A hub for holistic &amp; exceptional leadership.</string>
+    <string name="vision_description">At DEKIMU SPACE PROGRAM, our vision is to nurture a new generation of leaders who embody integrity, innovation, and empathy. We aspire to be a transformative force in society by creating an environment where individuals are empowered to realize their fullest potential.</string>
+    <string name="mission_title">Our Mission</string>
+    <string name="mission_subtitle">Redefining leadership through transformation.</string>
+    <string name="mission_description">Our mission at DEKIMU SPACE PROGRAM is to empower individuals with the skills, mindset, and values necessary for impactful leadership in today’s ever-changing world.</string>
+    <string name="values_title">Our Values</string>
+    <string name="values_description">Excellence, Integrity, Holism, and Community Transformation.</string>
+
+    <!-- Pillars -->
+    <string name="pillars_section_title">Core Pillars</string>
+    <string name="pillars_section_subtitle">The Foundation of Our Program</string>
+    <string name="pillar_speaking_title">Public Speaking</string>
+    <string name="pillar_speaking_desc">Master the art of communication and find your voice to influence change.</string>
+    <string name="pillar_leadership_title">Leadership Excellence</string>
+    <string name="pillar_leadership_desc">Develop the skills to lead with integrity, vision, and purpose.</string>
+    <string name="pillar_mental_title">Mental Health</string>
+    <string name="pillar_mental_desc">Promoting mental well-being and emotional intelligence as a core component of success.</string>
+    <string name="pillar_academic_title">Academics</string>
+    <string name="pillar_academic_desc">Encouraging academic excellence and intellectual growth through rigorous study.</string>
+
+    <!-- People Matter -->
+    <string name="people_matter_quote">\"This is where leaders rise.\"</string>
+    <string name="people_matter_desc">At DEKIMU Space Program, we don’t just talk about change - we train it. Through public speaking, academic excellence, mental wellness, and visionary leadership, we’re raising a new standard.</string>
+
+    <!-- Actions -->
+    <string name="action_start_learning">Start Learning</string>
+    <string name="action_explore_mission">Explore Mission</string>
+    <string name="action_view_all">View All</string>
+    <string name="action_enroll_now">Enroll Now</string>
+    <string name="action_learn_more">Learn More</string>
+    <string name="action_access_notes">Access Notes</string>
+
+    <!-- Contact Info -->
+    <string name="contact_email">info@dekimu.org</string>
+    <string name="contact_phone_1">0706 822 796</string>
+    <string name="contact_phone_2">0759 329 945</string>
+
+    <!-- Online / offline status -->
+    <string name="sync_status_offline">Offline — using saved DEKIMU content</string>
+    <string name="sync_status_not_configured">Online — saved DEKIMU content; live sync is not configured</string>
+    <string name="sync_status_idle">Online — saved DEKIMU content is ready</string>
+    <string name="sync_status_refreshing">Online — refreshing DEKIMU content…</string>
+    <string name="sync_status_updated">Online — updated %1$s</string>
+    <string name="sync_status_failed">Online — refresh failed; using saved DEKIMU content</string>
+    <string name="sync_action_retry">RETRY</string>
+    <string name="sync_not_configured_toast">Live sync is not configured in this build. Saved content still works offline.</string>
+    <string name="home_pillar_1_title">Public Speaking</string>
+    <string name="home_pillar_1_body">Find your voice, command the stage and lead with influence.</string>
+    <string name="home_pillar_2_title">Leadership Excellence</string>
+    <string name="home_pillar_2_body">Lead with integrity, vision and purpose.</string>
+    <string name="home_pillar_3_title">Mental Wellness</string>
+    <string name="home_pillar_3_body">Build resilience, emotional intelligence and balance.</string>
+    <string name="home_pillar_4_title">Academic Excellence</string>
+    <string name="home_pillar_4_body">Study with focus, mentorship and intellectual rigour.</string>
+    <string name="save_opportunity">Save opportunity</string>
+    <string name="remove_saved">Remove from saved</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark luminous chrome on API 27+: light navigation bar icons. -->
+    <color name="system_nav_bar">#04141C</color>
+    <bool name="light_system_nav_bar">false</bool>
+</resources>

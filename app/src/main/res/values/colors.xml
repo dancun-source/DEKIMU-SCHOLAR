@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================================
+         DEKIMU SCHOLAR — PROFESSIONAL COLOUR SYSTEM
+         Clickworker-style palette applied cleanly:
+         deep navy + restrained orange + light soft surfaces + clear ink.
+         No Clickworker logo/assets copied; only colour choices are reused.
+         ============================================================ -->
+
+    <!-- Clickworker source palette (observed from clickworker.com CSS variables) -->
+    <color name="cw_navy">#071F2D</color>
+    <color name="cw_navy_raised">#10283A</color>
+    <color name="cw_orange">#EE7620</color>
+    <color name="cw_orange_dark">#C25E14</color>
+    <color name="cw_yellow">#F8B02F</color>
+    <color name="cw_text">#1B2430</color>
+    <color name="cw_muted">#4A5668</color>
+    <color name="cw_muted_on_dark">#C9D3E0</color>
+    <color name="cw_line">#E3E7ED</color>
+    <color name="cw_soft">#F5F7FA</color>
+
+    <!-- Brand navy -->
+    <color name="navy_950">#04141C</color>
+    <color name="navy_900">#071F2D</color>
+    <color name="navy_800">#10283A</color>
+    <color name="navy_700">#1A3A4E</color>
+    <color name="navy_600">#2C526C</color>
+    <color name="navy_500">#315A82</color>
+
+    <!-- Warm accent: Clickworker orange/yellow, restrained. -->
+    <color name="gold_700">#A24D0E</color>
+    <color name="gold_600">#EE7620</color>
+    <color name="gold_500">#F8B02F</color>
+    <color name="gold_400">#F9C76B</color>
+    <color name="gold_100">#FEF0D5</color>
+    <color name="gold_50">#FFF8E8</color>
+
+    <!-- Professional blue retained for information/accessibility states. -->
+    <color name="edu_blue">#2563EB</color>
+    <color name="edu_blue_dark">#1D4ED8</color>
+    <color name="edu_blue_light">#EFF6FF</color>
+
+    <!-- Overlay for photography -->
+    <color name="photo_scrim">#99071F2D</color>
+
+    <!-- Luminous glass surfaces (Phase 4 flagship redesign) -->
+    <color name="surface_white">#E8F2F7</color>
+    <color name="surface_canvas">#071A24</color>
+    <color name="surface_variant">#D5E6EE</color>
+    <color name="line">#8FB8CC</color>
+
+    <!-- Ink / text -->
+    <color name="ink_900">#1B2430</color>
+    <color name="ink_700">#344054</color>
+    <color name="ink_500">#4A5668</color>
+    <color name="ink_400">#5A6678</color>
+    <color name="ink_300">#C9D3E0</color>
+
+    <!-- Meaningful states: readable on both light surfaces and dark cards. -->
+    <color name="state_success">#0F6F57</color>
+    <color name="state_success_bg">#E3F4EE</color>
+    <color name="state_warning">@color/gold_700</color>
+    <color name="state_warning_bg">#FEF0D5</color>
+    <color name="state_danger">#B3302F</color>
+    <color name="state_danger_bg">#FBE9E9</color>
+    <color name="state_info">@color/edu_blue_dark</color>
+    <color name="state_info_bg">#EFF6FF</color>
+
+    <!-- Pillar accents: Clickworker navy + orange base, plus restrained teal/blue. -->
+    <color name="pillar_speaking">#2563EB</color>
+    <color name="pillar_speaking_bg">#EFF6FF</color>
+    <color name="pillar_leadership">#EE7620</color>
+    <color name="pillar_leadership_bg">#FFF8E8</color>
+    <color name="pillar_mental">#2E8B7A</color>
+    <color name="pillar_mental_bg">#E5F4F0</color>
+    <color name="pillar_academic">#C25E14</color>
+    <color name="pillar_academic_bg">#FEF0D5</color>
+
+    <!-- ============================================================
+         COMPATIBILITY ALIASES — used by existing layouts and code
+         ============================================================ -->
+    <color name="primary">@color/navy_900</color>
+    <color name="primary_dark">@color/navy_950</color>
+    <color name="primary_light">@color/navy_700</color>
+    <color name="secondary">@color/gold_600</color>
+    <color name="secondary_dark">@color/gold_700</color>
+    <color name="secondary_light">@color/gold_100</color>
+    <color name="background">@color/surface_canvas</color>
+    <color name="surface">@color/surface_white</color>
+    <color name="divider">@color/line</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="text_primary">@color/ink_900</color>
+    <color name="text_secondary">@color/ink_500</color>
+    <color name="text_muted">@color/ink_400</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="status_success">@color/state_success</color>
+    <color name="status_success_bg">@color/state_success_bg</color>
+
+    <!-- Opportunity status colors -->
+    <color name="opportunity_open">@color/state_success</color>
+    <color name="opportunity_closing">@color/state_warning</color>
+    <color name="opportunity_closed">@color/ink_400</color>
+    <color name="opportunity_upcoming">@color/state_info</color>
+
+    <!-- Material 3 role aliases for professional component consistency. -->
+    <color name="colorPrimary">@color/navy_900</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorPrimaryContainer">#E8F1F6</color>
+    <color name="colorOnPrimaryContainer">@color/navy_900</color>
+    <color name="colorSecondary">@color/gold_600</color>
+    <color name="colorOnSecondary">@color/navy_950</color>
+    <color name="colorSecondaryContainer">@color/gold_100</color>
+    <color name="colorOnSecondaryContainer">@color/gold_700</color>
+    <color name="colorTertiary">@color/gold_600</color>
+    <color name="colorOnTertiary">@color/navy_950</color>
+    <color name="colorTertiaryContainer">@color/gold_100</color>
+    <color name="colorOnTertiaryContainer">@color/gold_700</color>
+    <color name="colorSurface">@color/surface_white</color>
+    <color name="colorOnSurface">@color/ink_900</color>
+    <color name="colorSurfaceVariant">@color/surface_variant</color>
+    <color name="colorOnSurfaceVariant">@color/ink_500</color>
+    <color name="colorOutline">@color/line</color>
+    <color name="colorOutlineVariant">@color/surface_variant</color>
+
+    <!-- Semantic roles (light text on frosted light glass). Orange #EE7620 is
+         for fills and accents, never small text on light surfaces: use
+         text_accent (gold_700) for that. -->
+    <color name="text_accent">@color/gold_700</color>
+    <color name="ripple">#1F071F2D</color>
+    <color name="ripple_light">#33FFFFFF</color>
+    <!-- Dark navigation bar on every API level: light icons throughout. -->
+    <color name="system_nav_bar">#04141C</color>
+
+    <!-- ============================================================
+         FLAGSHIP GLASS SYSTEM — luminous navy canvas + frosted layers
+         ============================================================ -->
+    <color name="glass_edge">#66D8E8F2</color>
+    <color name="glass_edge_bright">#B3FFFFFF</color>
+    <color name="glass_shadow">#9910141C</color>
+    <!-- Translucent frosted pearl: light source behind the glass stays visible. -->
+    <color name="glass_light_start">#E8F4FAE0</color>
+    <color name="glass_light_end">#D7E8F1C8</color>
+    <color name="glass_dark_start">#8A071F2D</color>
+    <color name="glass_dark_end">#B8102B3D</color>
+    <color name="glass_blue_accent">#662563EB</color>
+    <color name="glass_amber_accent">#66EE7620</color>
+    <color name="glass_teal_accent">#662E8B7A</color>
+    <color name="glass_gold_accent">#66F8B02F</color>
+    <color name="glow_teal">#2E8B7A</color>
+    <color name="glow_amber">#EE7620</color>
+    <color name="glow_blue">#2563EB</color>
+</resources>
