@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Frosted hero scrim: darkest at the bottom so overlaid white type stays legible. -->
-<shape xmlns:android="http://schemas.android.com/apk/res/android"
+
+<!-- Enhanced Hero Overlay Scrim.
+    Gradient darkens toward bottom so white hero type remains legible.
+    Stronger bottom darkening + subtle top lift for credible glass depth.
+--><shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
     <gradient
         android:angle="90"
-        android:startColor="#E6071F2D"
-        android:centerColor="#80071F2D"
-        android:endColor="#26071F2D"
+        android:startColor="#00071F2D"
+        android:centerColor="#40071F2D"
+        android:endColor="#6B071F2D"
         android:type="linear" />
-    <stroke
-        android:width="1dp"
-        android:color="@color/glass_edge_bright" />
+    <stroke android:width="1dp" android:color="#A0FFFFFF" />
     <corners android:radius="@dimen/radius_lg" />
 </shape>

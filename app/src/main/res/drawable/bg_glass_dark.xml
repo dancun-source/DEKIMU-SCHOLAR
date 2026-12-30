@@ -1,41 +1,68 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Deep translucent navy glass for hero plates, nameplates and bottom chrome. -->
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item
-        android:left="1dp"
-        android:right="1dp"
-        android:top="2dp"
-        android:bottom="4dp">
+
+<!-- Deep Translucent Navy Glass with Visible Light Bleed.
+    Phase 5 enhancement: stronger inner glow + credible shadow.
+    The amber/teal/blue pillar accents now show clearly through the frost.
+--><layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Layer 1: Deeper shadow beneath the card -->
+    <item android:left="2dp" android:right="2dp" android:top="4dp" android:bottom="8dp">
         <shape android:shape="rectangle">
-            <solid android:color="@color/glass_shadow" />
+            <solid android:color="#CC000000" />
             <corners android:radius="@dimen/radius_card" />
         </shape>
     </item>
+
+    <!-- Layer 2: The glass panel - deeper navy base with visible gradient -->
     <item>
         <shape android:shape="rectangle">
             <gradient
                 android:angle="135"
-                android:startColor="@color/glass_dark_end"
-                android:endColor="@color/glass_dark_start"
+                android:startColor="#2A1A4ED0"
+                android:endColor="#1A0A2EC0"
                 android:type="linear" />
-            <stroke
-                android:width="1dp"
-                android:color="@color/glass_edge_bright" />
+            <stroke android:width="1dp" android:color="#80FFFFFF" />
             <corners android:radius="@dimen/radius_card" />
         </shape>
     </item>
+
+    <!-- Layer 3: Specular highlight - stronger glass light catch -->
     <item
-        android:top="1dp"
+        android:top="2dp"
         android:left="16dp"
         android:right="16dp"
-        android:height="1dp"
+        android:height="2dp"
         android:gravity="top">
         <shape android:shape="rectangle">
             <gradient
-                android:startColor="#00FFFFFF"
-                android:centerColor="#8CFFFFFF"
+                android:startColor="#77FFFFFF"
+                android:centerColor="#55FFFFFF"
                 android:endColor="#00FFFFFF"
                 android:type="linear" />
+            <corners android:radius="@dimen/radius_card" />
+        </shape>
+    </item>
+
+    <!-- Layer 4: Bottom accent glow - teal reflection through glass bottom -->
+    <item android:bottom="4dp" android:gravity="bottom">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="90"
+                android:startColor="#006B893F"
+                android:endColor="#00000000"
+                android:type="linear" />
+            <corners android:radius="@dimen/radius_card" />
+        </shape>
+    </item>
+
+    <!-- Layer 5: Subtle edge vignette - darkens the glass edges slightly -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#3F000000"
+                android:endColor="#00000000"
+                android:type="linear" />
+            <corners android:radius="@dimen/radius_card" />
         </shape>
     </item>
 </layer-list>

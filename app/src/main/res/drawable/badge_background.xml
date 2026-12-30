@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shape xmlns:android="http://schemas.android.com/apk/res/android"
+
+<!-- Enhanced Badge/Pill.
+    Translucent glass: gold accent now shows clearly through the frost.
+    Smaller radius + subtle stroke for credential badges.
+--><shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
-    <solid android:color="@color/gold_100" />
-    <stroke android:width="1dp" android:color="@color/glass_edge" />
+    <solid android:color="#F8B02F50" />
+    <stroke android:width="1dp" android:color="#A8F8B02F" />
     <corners android:radius="@dimen/radius_pill" />
-    <padding
-        android:left="10dp"
-        android:top="4dp"
-        android:right="10dp"
-        android:bottom="4dp" />
+    <padding android:left="8dp" android:top="2dp" android:right="8dp" android:bottom="2dp" />
 </shape>

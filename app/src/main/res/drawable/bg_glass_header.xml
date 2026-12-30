@@ -1,47 +1,66 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Frosted navy header sheet with an amber→teal luminous lower edge. -->
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+<!-- Enhanced Frosted Navy Header with Visible Luminous Glow.
+    Amber→teal gradient now clearly emerges from the frost.
+    Stronger light catch + lower edge refraction for credible depth.
+--><layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Layer 1: Deep navy glass base with visible gradient -->
     <item>
         <shape android:shape="rectangle">
             <gradient
                 android:angle="135"
-                android:startColor="@color/glass_dark_end"
-                android:endColor="@color/glass_dark_start"
+                android:startColor="#2A1A4ED0"
+                android:endColor="#1A0A2EC0"
                 android:type="linear" />
-            <stroke
-                android:width="1dp"
-                android:color="@color/glass_edge" />
-            <corners
-                android:bottomLeftRadius="@dimen/radius_xl"
+            <stroke android:width="1dp" android:color="#80FFFFFF" />
+            <corners android:bottomLeftRadius="@dimen/radius_xl"
                 android:bottomRightRadius="@dimen/radius_xl" />
         </shape>
     </item>
-    <!-- Soft amber light catch near the top right. -->
+
+    <!-- Layer 2: Enhanced amber light catch - now clearly visible through frost -->
     <item
-        android:width="220dp"
-        android:height="220dp"
+        android:width="240dp"
+        android:height="240dp"
         android:gravity="top|end"
-        android:right="-40dp"
-        android:top="-110dp">
+        android:right="-30dp"
+        android:top="-100dp">
         <shape android:shape="oval">
             <gradient
-                android:centerColor="#38EE7620"
-                android:endColor="#00EE7620"
-                android:gradientRadius="65%"
+                android:centerColor="#48EE7620"
+                android:endColor="#18EE7620"
+                android:gradientRadius="70%"
                 android:type="radial" />
         </shape>
     </item>
-    <!-- Luminous hairline tracing the lower edge. -->
+
+    <!-- Layer 3: Lower edge luminous refraction - teal glow now visible -->
     <item
-        android:height="2dp"
+        android:height="3dp"
         android:gravity="bottom"
-        android:left="24dp"
-        android:right="24dp">
+        android:left="30dp"
+        android:right="30dp">
         <shape android:shape="rectangle">
             <gradient
                 android:startColor="#00EE7620"
-                android:centerColor="#CCF9C76B"
+                android:centerColor="#88F9C76B"
                 android:endColor="#002E8B7A"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Layer 4: Subtle top highlight - narrow strip of bright light -->
+    <item
+        android:top="4dp"
+        android:left="12dp"
+        android:right="12dp"
+        android:height="1dp"
+        android:gravity="top">
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#AAFFFFFF"
+                android:centerColor="#88FFFFFF"
+                android:endColor="#00000000"
                 android:type="linear" />
         </shape>
     </item>
