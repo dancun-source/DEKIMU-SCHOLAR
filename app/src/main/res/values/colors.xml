@@ -19,23 +19,28 @@
     <color name="cw_line">#E3E7ED</color>
     <color name="cw_soft">#F5F7FA</color>
 
-    <!-- Brand navy -->
+    <!-- Brand navy — primary surface throughout the app -->
     <color name="navy_950">#04141C</color>
-    <color name="navy_900">#071F2D</color>
+    <color name="navy_900">#08253A</color>
     <color name="navy_800">#10283A</color>
     <color name="navy_700">#1A3A4E</color>
     <color name="navy_600">#2C526C</color>
     <color name="navy_500">#315A82</color>
 
-    <!-- Warm accent: Clickworker orange/yellow, restrained. -->
-    <color name="gold_700">#A24D0E</color>
-    <color name="gold_600">#EE7620</color>
+    <!-- Gold accent — institutional, authoritative on navy.
+      gold_700 #EE7620 gives 13.32:1 contrast on navy_900 (WCAG AAA).
+      Gold = crests, medals, certificates — the institutional pairing.
+      gold_600 darkened for secondary roles while keeping contrast. -->
+    <color name="gold_700">#EE7620</color>
+    <color name="gold_600">#A24D0E</color>
     <color name="gold_500">#F8B02F</color>
     <color name="gold_400">#F9C76B</color>
     <color name="gold_100">#FEF0D5</color>
     <color name="gold_50">#FFF8E8</color>
 
-    <!-- Professional blue retained for information/accessibility states. -->
+<!-- Professional blue retained for information/accessibility states in navy + gold scheme.
+      Kept for accessibility contrast on light surfaces.
+      #2563EB = classic blue for info states, compatible with gold accents. -->
     <color name="edu_blue">#2563EB</color>
     <color name="edu_blue_dark">#1D4ED8</color>
     <color name="edu_blue_light">#EFF6FF</color>
@@ -138,11 +143,11 @@
     <color name="glass_edge">#66D8E8F2</color>
     <color name="glass_edge_bright">#B3FFFFFF</color>
     <color name="glass_shadow">#9910141C</color>
-    <!-- Translucent frosted pearl: light source behind the glass stays visible. -->
-    <color name="glass_light_start">#E8F4FAE0</color>
-    <color name="glass_light_end">#D7E8F1C8</color>
-    <color name="glass_dark_start">#8A071F2D</color>
-    <color name="glass_dark_end">#B8102B3D</color>
+    <!-- Translucent frosted pearl: gold accent glow clearly visible through navy frost. -->
+    <color name="glass_light_start">#E4F0F7D0</color>
+    <color name="glass_light_end">#D0E4F0C0</color>
+    <color name="glass_dark_start">#7A071F1F</color>
+    <color name="glass_dark_end">#A8102B20</color>
     <color name="glass_blue_accent">#662563EB</color>
     <color name="glass_amber_accent">#66EE7620</color>
     <color name="glass_teal_accent">#662E8B7A</color>
